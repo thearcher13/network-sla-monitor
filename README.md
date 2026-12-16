@@ -16,6 +16,13 @@ A Python-based network monitoring tool that runs `fping` against a list of IPv4/
 - Input validation and basic failure handling.
 - Unit tests for SLA scoring.
 
+## Dashboard Preview
+
+![Network SLA Monitor](./Screenshot%202026-12-17%20005513.png)
+
+![Network SLA Monitor](./Screenshot%202026-12-17%20005542.png)
+
+
 ## How the score works
 
 Each metric is mapped to a score between 0 and 100 using linear interpolation between the thresholds below. Values at or above the final threshold score zero.
