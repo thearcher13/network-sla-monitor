@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+ips.txt
+fping_log.txt
+network_metrics_*.jsonl
+*.log
+.pytest_cache/
+.coverage
